@@ -14,7 +14,7 @@ markdown wiki. Existing skill sets treat the wiki as an archive to query
 ## What it does
 
 ```
-you: quiz me on quantization
+you: quiz me on <any topic your wiki covers>
      ↓
 wiki-study:
   1. reads the index, picks the relevant pages (max ~12, reviewed first)
