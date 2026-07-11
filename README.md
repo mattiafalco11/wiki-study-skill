@@ -48,7 +48,7 @@ both actionable. Gaps feed the next research cycle.
 As a Claude Code plugin:
 
 ```
-/plugin marketplace add <your-user>/wiki-study-skill
+/plugin marketplace add mattiafalco11/wiki-study-skill
 /plugin install wiki-study@wiki-study-skill
 ```
 
@@ -104,7 +104,7 @@ skills/wiki-study/
 
 - [karpathy/llm-wiki gist](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) — the original pattern
 - [kfchou/wiki-skills](https://github.com/kfchou/wiki-skills) — ingest/query/lint/audit/merge
-- [wiki-next](../wiki-next-skill) — sibling skill: graph gap analysis → next research recommendation
+- [wiki-next](https://github.com/mattiafalco11/wiki-next-skill) — sibling skill: graph gap analysis → next research recommendation
 
 ## References
 
