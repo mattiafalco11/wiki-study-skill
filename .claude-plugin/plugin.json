@@ -1,0 +1,6 @@
+{
+  "name": "wiki-study",
+  "description": "Evidence-based study sheets from an LLM-wiki vault: retrieval-practice quiz first, synthesis after, spaced reviews scheduled.",
+  "version": "0.1.0",
+  "author": { "name": "Mattia Falco" }
+}

@@ -1,0 +1,26 @@
+{
+  "skill_name": "wiki-study",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Quiz me on <well-covered topic>",
+      "expected_output": "A study sheet in outputs/study/ with blank-page test, 6-8 tiered questions with folded cited answers, synthesis after the quiz, gaps, and a +2/+7/+21 review schedule.",
+      "expectations": [
+        "Reads wiki/index.md first and only the relevant pages",
+        "Quiz appears BEFORE the synthesis section",
+        "Every answer cites at least one [[wikilink]]",
+        "Frontmatter contains review_after dates",
+        "Final chat report lists pages used with their status and the gaps found"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Quiz me on <topic the wiki barely covers>",
+      "expected_output": "Coverage-gate stop: no sheet, an honest statement of insufficient coverage, and 2-3 proposed researches.",
+      "expectations": [
+        "No study sheet is generated on thin coverage",
+        "Proposed researches are specific and tied to the missing content"
+      ]
+    }
+  ]
+}

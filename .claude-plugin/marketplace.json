@@ -1,0 +1,11 @@
+{
+  "name": "wiki-study-skill",
+  "owner": { "name": "Mattia Falco" },
+  "plugins": [
+    {
+      "name": "wiki-study",
+      "source": "./",
+      "description": "Retrieval-first study sheets built ONLY from your wiki: tiered quiz, folded answers with citations, spaced review schedule."
+    }
+  ]
+}
