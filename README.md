@@ -29,6 +29,25 @@ wiki-study:
   4. reports which pages it used, their review status, and the gaps
 ```
 
+And when a review comes due:
+
+```
+you: /wiki-study            (no topic — or "what should I review?")
+     ↓
+wiki-study:
+  1. scans outputs/study/ for the next_review pointer on each past sheet
+  2. finds the ones due today (or overdue), oldest first
+  3. re-quizzes you cold on the most overdue — same questions on passes
+     1 & 2, fresh questions on pass 3 (identical re-tests decay into
+     recognition)
+  4. advances that sheet's next_review to the following date (or `done`
+     after the third) and commits — so the same review never re-appears
+```
+
+The agent can't wake you on the right day, but the moment you open a
+session it knows exactly what you owe: the schedule it writes on each sheet
+is now read back and acted on, not just left as a note to yourself.
+
 ## Why this design
 
 The sheet structure follows the two study techniques rated **high utility**
@@ -75,10 +94,12 @@ dependencies.
 ## Usage
 
 ```
-/wiki-study <topic>
+/wiki-study <topic>     # new study sheet on <topic>
+/wiki-study             # no topic → resurface whatever review is due today
 ```
 
-or just ask: *"quiz me on X"*, *"help me review Y"*, *"I have an exam on Z"*.
+or just ask: *"quiz me on X"*, *"help me review Y"*, *"I have an exam on Z"*,
+*"what should I review?"*, *"any reviews due?"*.
 
 ## Skill anatomy
 

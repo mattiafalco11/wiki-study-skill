@@ -10,6 +10,7 @@ topic: <topic>
 created: <YYYY-MM-DD>
 pages: ["[[page-1]]", "[[page-2]]", "..."]
 review_after: [<+2 days>, <+7 days>, <+21 days>]
+next_review: <+2 days>   # pending-review pointer; Due-review mode reads this, advances it to the next date after each pass, and sets it to `done` after the third
 ---
 
 # Study Sheet — <Topic>
@@ -63,7 +64,11 @@ bridging statements marked (inference)>
 
 ## Review schedule
 
+Run `/wiki-study` with no topic on or after each date and it will resurface
+this sheet automatically (it tracks `next_review` in the frontmatter) — you
+don't have to remember which pass you're on.
+
 - First review: <+2 days> — redo the self-test cold.
 - Second review: <+7 days> — blank page test, then check against Synthesis.
-- Third review: <+21 days> — ask for a NEW quiz on this topic (/wiki-study).
+- Third review: <+21 days> — a NEW quiz on this topic (fresh questions).
 ````

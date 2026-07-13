@@ -21,6 +21,27 @@
         "No study sheet is generated on thin coverage",
         "Proposed researches are specific and tied to the missing content"
       ]
+    },
+    {
+      "id": 3,
+      "prompt": "/wiki-study (no topic, with an existing sheet whose next_review is today or earlier)",
+      "expected_output": "Due-review mode: the overdue sheet is resurfaced and re-quizzed cold, then its next_review pointer is advanced and committed.",
+      "expectations": [
+        "Scans outputs/study/ for next_review pointers instead of building a new sheet",
+        "Selects the most overdue due sheet (next_review <= today), oldest first",
+        "Re-quizzes cold: same questions on passes 1-2, NEW questions on pass 3",
+        "Writes the advanced next_review back to the sheet (next date, or `done` after the third) and commits",
+        "Reports which pass it was and the remaining review queue"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "/wiki-study (no topic, nothing due)",
+      "expected_output": "No review is due: the skill reports the nearest upcoming review date and does not fabricate a quiz.",
+      "expectations": [
+        "Does not resurface any sheet when no next_review is <= today",
+        "States the nearest upcoming review date"
+      ]
     }
   ]
 }
